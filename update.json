@@ -1,5 +1,5 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "notes": "v1.6.1 更新验证：真实下载、SHA-256 校验、自动替换并重启。",
   "published_at": "2026-12-22T21:40:00+08:00",
   "repo": "ETQWFD/minecraft-MSL-server",
@@ -14,8 +14,8 @@
     "linux-x64": {
       "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
       "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
-      "size": 25543968,
-      "sha256": "b3a89b89fac584802ff5a886c11897f6ad8a539b8ac6425ca0efc4f29f1f1d15"
+      "size": 25544040,
+      "sha256": "8958cdc6e6ac26eb66d8c3f464a14b36cbb4f691a294e9a3c53bcba3db4dea4c"
     },
     "macos-universal": {
       "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-macOS-Universal-app.zip",
