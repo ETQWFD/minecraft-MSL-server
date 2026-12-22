@@ -1,15 +1,15 @@
 {
-  "version": "1.6.2",
-  "notes": "v1.6.1 更新验证：真实下载、SHA-256 校验、自动替换并重启。",
-  "published_at": "2026-12-22T21:40:00+08:00",
+  "version": "1.6.0",
+  "notes": "v1.6.0：全新现代设置中心（左下角 by ET）；真实检查更新（节点测速、下载进度、SHA-256 校验、原子替换并重启）；服务器核心市场（11 类核心、全版本、替换前自动备份）；服务器 Mod/插件市场；高玩家数量与启动器 CPU 优化；网页 SSE 实时状态与外部服务器识别、实时终端；修复现代 Forge 26.x 启动识别；公网 IPv4 / UPnP / 防火墙诊断。",
+  "published_at": "2026-12-22T22:10:00+08:00",
   "repo": "ETQWFD/minecraft-MSL-server",
   "page_url": "https://github.com/ETQWFD/minecraft-MSL-server",
   "assets": {
     "windows-x64": {
       "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-Windows-Portable.exe",
       "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-Windows-Portable.exe",
-      "size": 18857824,
-      "sha256": "3022686553e5ff49352dccd9ac5bad593513e513ad2e5c87ed72853a869fd1fe"
+      "size": 18858064,
+      "sha256": "d1f0fb12f63100ce4a915bd8dcfc346f9f9681b03f87168d50b791b100e96abe"
     },
     "linux-x64": {
       "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
@@ -20,8 +20,8 @@
     "macos-universal": {
       "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-macOS-Universal-app.zip",
       "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-macOS-Universal-app.zip",
-      "size": 60246280,
-      "sha256": "c2710087d552db43d373b8ce694e330fd68635ffb16e10f8982315c875777d57"
+      "size": 60246598,
+      "sha256": "be684909598fa3de6aa52562bac5cb62ccf944a2ec2d0e23c6d5fcfafee3b424"
     }
   }
 }
