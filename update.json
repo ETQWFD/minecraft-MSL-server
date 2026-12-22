@@ -1,0 +1,27 @@
+{
+  "version": "1.6.0",
+  "notes": "v1.6.0：全新现代设置中心；检查更新（就近节点测速、SHA-256 校验、原子替换重启）；核心市场支持 Vanilla/Paper/Purpur/Fabric/Forge/NeoForge/Quilt/Folia/Velocity/Waterfall/BungeeCord 全版本并带替换备份；新增服务器 Mod/插件市场；修复现代 Forge 26.x args 文件启动识别；高玩家数量与启动器 CPU 优化；网页面板 SSE 实时检测外部服务器与实时终端；左下角 by ET。",
+  "published_at": "2026-12-22T21:40:00+08:00",
+  "repo": "ETQWFD/minecraft-MSL-server",
+  "page_url": "https://github.com/ETQWFD/minecraft-MSL-server",
+  "assets": {
+    "windows-x64": {
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-Windows-Portable.exe",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-Windows-Portable.exe",
+      "size": 18857680,
+      "sha256": "74f65eff3b9d79969b66ff22800d6c4d2d168afb28d6aaf6a332d945a9b948b8"
+    },
+    "linux-x64": {
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
+      "size": 25543648,
+      "sha256": "4e2963e0a851388238286ae8f8c64fa8001a3e6cf4819bdfa176d7692729afb0"
+    },
+    "macos-universal": {
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-macOS-Universal-app.zip",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-macOS-Universal-app.zip",
+      "size": 60246182,
+      "sha256": "1a695d3e0552fd907adc9741cc08977dd22967df9e12609fb74e2ff0b7b4f784"
+    }
+  }
+}
