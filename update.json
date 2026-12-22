@@ -1,27 +1,27 @@
 {
-  "version": "1.6.0",
-  "notes": "v1.6.0：全新现代设置中心（左下角 by ET）；真实检查更新（节点测速、下载进度、SHA-256 校验、原子替换并重启）；服务器核心市场（11 类核心、全版本、替换前自动备份）；服务器 Mod/插件市场；高玩家数量与启动器 CPU 优化；网页 SSE 实时状态与外部服务器识别、实时终端；修复现代 Forge 26.x 启动识别；公网 IPv4 / UPnP / 防火墙诊断。",
-  "published_at": "2026-12-22T22:10:00+08:00",
+  "version": "1.6.1",
+  "notes": "v1.6.1：设置中心全面改用现代矢量图标（左下角 by ET）；服务器核心市场升级为 11 类核心图标卡片，显示每类核心用途说明；服务器 Mod/插件市场显示 Modrinth 真实项目图标、用途简介、作者、下载量与分类，并支持滚动浏览；修复三平台冻结版中 Mod 图标无法显示的问题；继续优化后台 CPU 占用，空闲时保持低占用。",
+  "published_at": "2026-12-23T06:05:00+08:00",
   "repo": "ETQWFD/minecraft-MSL-server",
   "page_url": "https://github.com/ETQWFD/minecraft-MSL-server",
   "assets": {
     "windows-x64": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-Windows-Portable.exe",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-Windows-Portable.exe",
-      "size": 18858064,
-      "sha256": "d1f0fb12f63100ce4a915bd8dcfc346f9f9681b03f87168d50b791b100e96abe"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.1-Windows-Portable.exe",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.1/Minecraft-Server-Launcher-Pro-Max-1.6.1-Windows-Portable.exe",
+      "size": 18879000,
+      "sha256": "4d102f81d274495ccc39a44d6391fa886ff795668b23c65a5433bfc7b4cf81f1"
     },
     "linux-x64": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
-      "size": 25543968,
-      "sha256": "a76483eae886f40a328a677139a7832d76bd8df6c211b88115acb1017fb49450"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.1-Linux-x86_64",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.1/Minecraft-Server-Launcher-Pro-Max-1.6.1-Linux-x86_64",
+      "size": 25555000,
+      "sha256": "b758b5ecf289b8abf3b0bd53854783f834e8517857c1134385617530a733b1e7"
     },
     "macos-universal": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-macOS-Universal-app.zip",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-macOS-Universal-app.zip",
-      "size": 60246598,
-      "sha256": "be684909598fa3de6aa52562bac5cb62ccf944a2ec2d0e23c6d5fcfafee3b424"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.1-macOS-Universal-app.zip",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.1/Minecraft-Server-Launcher-Pro-Max-1.6.1-macOS-Universal-app.zip",
+      "size": 60254715,
+      "sha256": "eebc8c28b511e8e983695a888f86135b2c31cd00c6d7a38537226c46e43b17c3"
     }
   }
 }
