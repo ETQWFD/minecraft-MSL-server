@@ -8,20 +8,20 @@
     "windows-x64": {
       "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-Windows-Portable.exe",
       "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-Windows-Portable.exe",
-      "size": 18857680,
-      "sha256": "74f65eff3b9d79969b66ff22800d6c4d2d168afb28d6aaf6a332d945a9b948b8"
+      "size": 18857824,
+      "sha256": "3022686553e5ff49352dccd9ac5bad593513e513ad2e5c87ed72853a869fd1fe"
     },
     "linux-x64": {
       "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
       "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
-      "size": 25543648,
-      "sha256": "4e2963e0a851388238286ae8f8c64fa8001a3e6cf4819bdfa176d7692729afb0"
+      "size": 25543784,
+      "sha256": "ec0da2bb5f44560f64f9916f8ad3510e09a271e4598104fa3914c42a967654e3"
     },
     "macos-universal": {
       "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-macOS-Universal-app.zip",
       "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-macOS-Universal-app.zip",
-      "size": 60246182,
-      "sha256": "1a695d3e0552fd907adc9741cc08977dd22967df9e12609fb74e2ff0b7b4f784"
+      "size": 60246280,
+      "sha256": "c2710087d552db43d373b8ce694e330fd68635ffb16e10f8982315c875777d57"
     }
   }
 }
