@@ -14,8 +14,8 @@
     "linux-x64": {
       "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
       "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.0/Minecraft-Server-Launcher-Pro-Max-1.6.0-Linux-x86_64",
-      "size": 25543784,
-      "sha256": "ec0da2bb5f44560f64f9916f8ad3510e09a271e4598104fa3914c42a967654e3"
+      "size": 25543968,
+      "sha256": "b3a89b89fac584802ff5a886c11897f6ad8a539b8ac6425ca0efc4f29f1f1d15"
     },
     "macos-universal": {
       "name": "Minecraft-Server-Launcher-Pro-Max-1.6.0-macOS-Universal-app.zip",
