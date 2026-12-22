@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "notes": "v1.6.0：全新现代设置中心；检查更新（就近节点测速、SHA-256 校验、原子替换重启）；核心市场支持 Vanilla/Paper/Purpur/Fabric/Forge/NeoForge/Quilt/Folia/Velocity/Waterfall/BungeeCord 全版本并带替换备份；新增服务器 Mod/插件市场；修复现代 Forge 26.x args 文件启动识别；高玩家数量与启动器 CPU 优化；网页面板 SSE 实时检测外部服务器与实时终端；左下角 by ET。",
+  "version": "1.6.1",
+  "notes": "v1.6.1 更新验证：真实下载、SHA-256 校验、自动替换并重启。",
   "published_at": "2026-12-22T21:40:00+08:00",
   "repo": "ETQWFD/minecraft-MSL-server",
   "page_url": "https://github.com/ETQWFD/minecraft-MSL-server",
