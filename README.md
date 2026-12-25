@@ -2,25 +2,27 @@
 
 **by ET** · Windows / Linux / macOS 三平台 Minecraft 服务器桌面启动器 + HTTPS 网页面板。
 
-## v1.6.2 重点
+## v1.6.3 重点
 
-- **Windows 防火墙真实 UAC 授权**：非管理员运行点击「一键修复公网访问」/「放行防火墙端口」时，会真正弹出 Windows UAC 管理员授权窗口，不再静默调用 netsh 误报“已放行”
-- **规则逐条校验**：通过 PowerShell `New-NetFirewallRule` 写入 TCP 8080、TCP 25565、UDP 25565、UDP 19132 入站放行规则，并用 `Get-NetFirewallRule` + `Get-NetFirewallPortFilter` 校验方向、动作、启用状态、协议与端口；全部通过才回报成功
-- **失败不再假成功**：取消 UAC、等待超时、规则校验失败或缺少端口时明确提示“Windows 防火墙未放行”，写入警告日志；只放行 Minecraft 端口，不关闭整个 Windows 防火墙
-- **网页端同步**：设置页提示 UAC 操作，修复按钮等待期间显示“等待 Windows 管理员授权（UAC 请点「是」）…”，等待超时从 60 秒延长到 180 秒
-- 保留 v1.6.1 全部能力：矢量图标设置中心、核心市场 11 类图标卡片、Mod 市场真实 Modrinth 图标与简介、低 CPU 占用、检查更新弹窗与三平台安装包
+- **修复 3D 地图不显示**：适配 Minecraft 26.2 新世界格式（`dimensions/minecraft/<dimension>/region`、出生点 `Data.spawn.pos`、玩家数据 `players/data/<uuid>.dat` + NBT `Dimension`），继续兼容旧版 `region`/`DIM-1`/`DIM1` 与 Bukkit 多世界目录
+- **地图自动定位与跟随**：出生点附近没有完整地形时，自动定位到在线玩家或最近的已生成区域；玩家走出当前视野时地图自动跟随；手动点「回到出生点」不会被自动拉走
+- **更快更省资源**：玩家位置刷新只重读实体文件，不再每次重建整张地形；自适应 8/16/30 秒刷新
+- **更稳的区块读取**：支持外部 `.mcc` 区块、LZ4 压缩区块；单个损坏区块不会拖垮整张地图
+- **真实世界验证**：官方 Minecraft 26.2 完整生成世界（1024 区块 / 13456 列有效地形）实测渲染地形、水域、洞穴、生物与玩家 3D 皮肤，115 项测试全部通过
 
 ## 下载
 
-前往 [Releases](https://github.com/ETQWFD/minecraft-MSL-server/releases/tag/v1.6.2)：
+前往 [Releases](https://github.com/ETQWFD/minecraft-MSL-server/releases/tag/v1.6.3)：
 
-- `Minecraft-Server-Launcher-Pro-Max-1.6.2-Windows-Setup.exe` — Windows 安装包
-- `Minecraft-Server-Launcher-Pro-Max-1.6.2-Windows-Portable.exe` — Windows 便携版（自动更新资产，已 Authenticode 签名）
-- `minecraft-server-launcher-pro-max_1.6.2_amd64.deb` — Linux Debian/Ubuntu 安装包
-- `Minecraft-Server-Launcher-Pro-Max-1.6.2-Linux-x86_64.tar.gz` — Linux 便携版
-- `Minecraft-Server-Launcher-Pro-Max-1.6.2-macOS-Universal.dmg` — macOS Apple Silicon + Intel 通用安装包
-- `Minecraft-Server-Launcher-Pro-Max-1.6.2-src.zip` — 完整源码
+- `Minecraft-Server-Launcher-Pro-Max-1.6.3-Windows-Setup.exe` — Windows 安装包
+- `Minecraft-Server-Launcher-Pro-Max-1.6.3-Windows-Portable.exe` — Windows 便携版（自动更新资产，已 Authenticode 签名）
+- `minecraft-server-launcher-pro-max_1.6.3_amd64.deb` — Linux Debian/Ubuntu 安装包
+- `Minecraft-Server-Launcher-Pro-Max-1.6.3-Linux-x86_64.tar.gz` — Linux 便携版
+- `Minecraft-Server-Launcher-Pro-Max-1.6.3-macOS-Universal.dmg` — macOS Apple Silicon + Intel 通用安装包
+- `Minecraft-Server-Launcher-Pro-Max-1.6.3-src.zip` — 完整源码
 
-## Windows 防火墙使用说明
+## 3D 地图说明
 
-点击「一键修复公网访问」后，请在**运行启动器的 Windows 电脑**上弹出的 UAC 窗口点击「是」。如果取消或关闭 UAC，日志会明确提示“Windows 防火墙未放行”，不会再显示“已放行”。放行后外网 IPv4 仍无法访问时，请检查路由器端口转发/UPnP、运营商 CGNAT 与云服务器安全组。
+打开网页面板「3D 地图」即可查看服务器世界地形、生物与玩家。支持主世界 / 下界 / 末地切换；未生成的维度会明确提示“该维度还没有生成地形”，不会显示假地形。支持定位玩家并聚焦查看 3D 皮肤、回到出生点、显示/隐藏生物与离线玩家。若自动定位没有对准你的位置，可在「定位玩家…」下拉框直接选择在线玩家。
+
+by ET

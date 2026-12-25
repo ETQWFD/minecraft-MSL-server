@@ -1,27 +1,27 @@
 {
-  "version": "1.6.2",
-  "notes": "v1.6.2：修复 Windows 防火墙“假放行”问题。点击一键修复公网访问/放行防火墙端口时，非管理员运行会真正弹出 Windows UAC 管理员授权窗口并等待确认；随后由 PowerShell 写入入站放行规则，并用 Get-NetFirewallRule / Get-NetFirewallPortFilter 逐条校验，只有校验通过才显示已放行。取消 UAC、超时或校验失败都会明确提示未放行并写入警告日志，不再误报成功；只放行必要端口，不关闭整个 Windows 防火墙。网页端等待 UAC 超时延长到 180 秒并同步提示。",
-  "published_at": "2026-12-23T19:20:00+08:00",
+  "version": "1.6.3",
+  "notes": "v1.6.3：全面修复 3D 地图“玩家已进入世界但地图不显示/不可用”。适配 Minecraft 26.2 新世界格式：维度目录改为 dimensions/minecraft/<dimension>/region，出生点改为 Data.spawn.pos，玩家数据统一到 players/data/<uuid>.dat 并读取 NBT Dimension，同时继续兼容旧版 region/DIM-1/DIM1 与 Bukkit 多世界目录；出生点附近没有完整地形时自动定位到在线玩家或最近的已生成区域，玩家走出当前地图范围时自动跟随；/api/map/players 只重读实体不再每次重建整张地形，地图轮询更省 CPU；支持外部 .mcc 区块与 LZ4 压缩区块，单个损坏区块不再拖垮整张地图。已在真实 Minecraft 26.2 完整生成世界（1024 区块 / 13456 列地形）与冻结版程序 + Chromium 中验证地形、生物、玩家标记、3D 皮肤与全部控件，115 项测试全部通过。",
+  "published_at": "2026-12-25T18:56:01+08:00",
   "repo": "ETQWFD/minecraft-MSL-server",
   "page_url": "https://github.com/ETQWFD/minecraft-MSL-server",
   "assets": {
     "windows-x64": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.2-Windows-Portable.exe",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.2/Minecraft-Server-Launcher-Pro-Max-1.6.2-Windows-Portable.exe",
-      "size": 18885176,
-      "sha256": "fbf886a2830c749a246093d686ee6fbfcded5f4cc4385338edf31c613e00469c"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.3-Windows-Portable.exe",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.3/Minecraft-Server-Launcher-Pro-Max-1.6.3-Windows-Portable.exe",
+      "size": 18895088,
+      "sha256": "21dc46de20cdf5cbcdd82c6b2e3bf348e87d8b42e8d5bb2067e03cc129c61b42"
     },
     "linux-x64": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.2-Linux-x86_64",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.2/Minecraft-Server-Launcher-Pro-Max-1.6.2-Linux-x86_64",
-      "size": 25559224,
-      "sha256": "55fa1862d48aabf114aed53023bb3a94667bcef90416cfff3c7932d06d38f136"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.3-Linux-x86_64",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.3/Minecraft-Server-Launcher-Pro-Max-1.6.3-Linux-x86_64",
+      "size": 25564800,
+      "sha256": "d97ae0f07dae16e246ce95a10a2e7aedf735dc0d3762bbd34c07facca12ffcdf"
     },
     "macos-universal": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.2-macOS-Universal-app.zip",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.2/Minecraft-Server-Launcher-Pro-Max-1.6.2-macOS-Universal-app.zip",
-      "size": 60259343,
-      "sha256": "460636a0d2b158c637d19c65c1835fa24e18d699ad95d670ff5beabefa95176c"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.3-macOS-Universal-app.zip",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.3/Minecraft-Server-Launcher-Pro-Max-1.6.3-macOS-Universal-app.zip",
+      "size": 60196241,
+      "sha256": "b434ef89cd8eeac8c9b2afe0df09f6d77e21038b1f2dda7ad0eee98c88493a26"
     }
   }
 }
