@@ -1,27 +1,27 @@
 {
-  "version": "1.6.3",
-  "notes": "v1.6.3：全面修复 3D 地图“玩家已进入世界但地图不显示/不可用”。适配 Minecraft 26.2 新世界格式：维度目录改为 dimensions/minecraft/<dimension>/region，出生点改为 Data.spawn.pos，玩家数据统一到 players/data/<uuid>.dat 并读取 NBT Dimension，同时继续兼容旧版 region/DIM-1/DIM1 与 Bukkit 多世界目录；出生点附近没有完整地形时自动定位到在线玩家或最近的已生成区域，玩家走出当前地图范围时自动跟随；/api/map/players 只重读实体不再每次重建整张地形，地图轮询更省 CPU；支持外部 .mcc 区块与 LZ4 压缩区块，单个损坏区块不再拖垮整张地图。已在真实 Minecraft 26.2 完整生成世界（1024 区块 / 13456 列地形）与冻结版程序 + Chromium 中验证地形、生物、玩家标记、3D 皮肤与全部控件，115 项测试全部通过。",
-  "published_at": "2026-12-25T18:56:01+08:00",
+  "version": "1.6.4",
+  "notes": "v1.6.4：修复 3D 地图全部反馈问题并补全四语言翻译。①玩家移动实时同步：在线玩家位置改为 RCON 快速轮询（约 0.32 秒刷新、最多 8 人、单轮 0.55 秒上限），3D 皮肤模型、朝向、行走动作与标签近实时跟随，走出窗口自动保持视野；②默认 1 格=1 方块细像素地形（cell=1/span=128，真实 26.2 世界 78 区块 15840 列、高度 34~149），首次打开直接全尺寸总览；③修正鼠标拖动方向：向上拖视角上抬、向下拖视角俯视；④新增地表/地下切片图层与 Y 滑块（-64~319），切片跳过空气/植物只显示该层真实方块，Y=0 可见深板岩洞穴、矿层、岩浆与水域，空层有提示，完整区块兼容 26.2 新维度目录/旧目录/Bukkit 系；⑤玩家 3D 模型改为 2 格真实身高，不再巨大遮挡；⑥新增 80 种生物专属 8×8 像素头像 SVG（牛/猪/苦力怕/僵尸/骷髅/蜘蛛/羊/蝙蝠/发光鱿鱼/僵尸村民等），未知生物哈希配色兜底；⑦玩家约 0.32 秒、生物约 1.5 秒、地形每约 1.4 秒用 terrain_rev 指纹检测区块变化并自动静默重载保持视角；⑧简体中文/繁體中文/English/日本語 562 条源文案×3 译语，补齐 80 种生物名与地图标签/下拉/title/placeholder/aria-label/动态相对时间，English 0 汉字残留、繁體 0 简体残留，切换无错误。全量 124 项测试通过，真实 26.2 世界 + Linux 冻结版 + Chromium 实测。",
+  "published_at": "2026-12-26T10:11:37+08:00",
   "repo": "ETQWFD/minecraft-MSL-server",
   "page_url": "https://github.com/ETQWFD/minecraft-MSL-server",
   "assets": {
     "windows-x64": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.3-Windows-Portable.exe",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.3/Minecraft-Server-Launcher-Pro-Max-1.6.3-Windows-Portable.exe",
-      "size": 18895088,
-      "sha256": "21dc46de20cdf5cbcdd82c6b2e3bf348e87d8b42e8d5bb2067e03cc129c61b42"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.4-Windows-Portable.exe",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.4/Minecraft-Server-Launcher-Pro-Max-1.6.4-Windows-Portable.exe",
+      "size": 18951488,
+      "sha256": "9554f67d35c735056b5aa314a70099d50e9478a821067fb7a8d782e9f6420855"
     },
     "linux-x64": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.3-Linux-x86_64",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.3/Minecraft-Server-Launcher-Pro-Max-1.6.3-Linux-x86_64",
-      "size": 25564800,
-      "sha256": "d97ae0f07dae16e246ce95a10a2e7aedf735dc0d3762bbd34c07facca12ffcdf"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.4-Linux-x86_64",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.4/Minecraft-Server-Launcher-Pro-Max-1.6.4-Linux-x86_64",
+      "size": 25615312,
+      "sha256": "4659ccb665ea242dd85fd3a2930fa0894206c5ffd9706d58cab2cc1fda4154a7"
     },
     "macos-universal": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.3-macOS-Universal-app.zip",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.3/Minecraft-Server-Launcher-Pro-Max-1.6.3-macOS-Universal-app.zip",
-      "size": 60196241,
-      "sha256": "b434ef89cd8eeac8c9b2afe0df09f6d77e21038b1f2dda7ad0eee98c88493a26"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.4-macOS-Universal-app.zip",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.4/Minecraft-Server-Launcher-Pro-Max-1.6.4-macOS-Universal-app.zip",
+      "size": 60247222,
+      "sha256": "742f822841c94f67ab9af42fc84a0c41f6b7d20410aab6e43a211c97c5cf4cfa"
     }
   }
 }
