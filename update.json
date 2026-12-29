@@ -60,8 +60,8 @@
       "sha256": "364a0b31be6efe6e139374272bfa1c34a12eeea77eefcf9078fc3bd74cf9927b"
     },
     "manual": {
-      "name": "使用说明.md",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/使用说明.md",
+      "name": "User-Manual-zh-CN.md",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/User-Manual-zh-CN.md",
       "size": 37735,
       "sha256": "441b9702a46d844a9b82aa3256ebd5a375d6fb8a45955ff12f1eba048e9929ba"
     }
