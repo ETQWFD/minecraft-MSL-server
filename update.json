@@ -1,27 +1,69 @@
 {
-  "version": "1.6.4",
-  "notes": "v1.6.4：修复 3D 地图全部反馈问题并补全四语言翻译。①玩家移动实时同步：在线玩家位置改为 RCON 快速轮询（约 0.32 秒刷新、最多 8 人、单轮 0.55 秒上限），3D 皮肤模型、朝向、行走动作与标签近实时跟随，走出窗口自动保持视野；②默认 1 格=1 方块细像素地形（cell=1/span=128，真实 26.2 世界 78 区块 15840 列、高度 34~149），首次打开直接全尺寸总览；③修正鼠标拖动方向：向上拖视角上抬、向下拖视角俯视；④新增地表/地下切片图层与 Y 滑块（-64~319），切片跳过空气/植物只显示该层真实方块，Y=0 可见深板岩洞穴、矿层、岩浆与水域，空层有提示，完整区块兼容 26.2 新维度目录/旧目录/Bukkit 系；⑤玩家 3D 模型改为 2 格真实身高，不再巨大遮挡；⑥新增 80 种生物专属 8×8 像素头像 SVG（牛/猪/苦力怕/僵尸/骷髅/蜘蛛/羊/蝙蝠/发光鱿鱼/僵尸村民等），未知生物哈希配色兜底；⑦玩家约 0.32 秒、生物约 1.5 秒、地形每约 1.4 秒用 terrain_rev 指纹检测区块变化并自动静默重载保持视角；⑧简体中文/繁體中文/English/日本語 562 条源文案×3 译语，补齐 80 种生物名与地图标签/下拉/title/placeholder/aria-label/动态相对时间，English 0 汉字残留、繁體 0 简体残留，切换无错误。全量 124 项测试通过，真实 26.2 世界 + Linux 冻结版 + Chromium 实测。",
-  "published_at": "2026-12-26T10:11:37+08:00",
+  "version": "1.6.5",
+  "notes": "v1.6.5：公网访问、离线模式、设置窗口与性能修复。①公网无法使用：启动器内置免端口转发公网隧道，自动调用系统 OpenSSH 建立 localhost.run / pinggy 反向隧道并自动轮换线路，生成公网 HTTPS 网页面板与公网游戏地址；网页面板经回环桥注入 X-Forwarded-Proto/Ssl，登录、HSTS 与 Secure Cookie 正常；设置页与网页面板提供一键修复公网访问、开启/关闭隧道按钮，主界面优先显示隧道地址。②下载/启动服务端禁用正版验证：核心市场下载对话框、桌面设置与网页设置新增离线模式选项；下载完成立即写入 server.properties 的 online-mode=false（文件不存在会创建，保留注释/顺序/其它键）；启动、重启、崩溃自动重启前自动检查并写入；关闭开关且文件存在时恢复 online-mode=true；修复配置校验把字符串 \"false\" 当成 true 的布尔解析问题。③设置窗口保存按钮被遮挡：底部 取消/保存设置 栏固定，页面主体改为可滚动容器并支持鼠标滚轮，内容再长也能点到保存。④卡顿与内存：Java 服务端（最大内存≥1024MB 且未自定义 GC）自动追加 -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200；离开 3D 地图页面时释放地形/实体/皮肤贴图几何材质与 WebGL 资源；降低桌面轮询频率并关闭隧道管道。⑤多语言与测试：补齐 English / 日本語 / 繁體中文 的离线模式、公网隧道、地图与错误提示翻译；142 项测试全部通过。",
+  "published_at": "2026-12-29T19:35:00+08:00",
   "repo": "ETQWFD/minecraft-MSL-server",
   "page_url": "https://github.com/ETQWFD/minecraft-MSL-server",
   "assets": {
     "windows-x64": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.4-Windows-Portable.exe",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.4/Minecraft-Server-Launcher-Pro-Max-1.6.4-Windows-Portable.exe",
-      "size": 18951488,
-      "sha256": "9554f67d35c735056b5aa314a70099d50e9478a821067fb7a8d782e9f6420855"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.5-Windows-Portable.exe",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/Minecraft-Server-Launcher-Pro-Max-1.6.5-Windows-Portable.exe",
+      "size": 18980632,
+      "sha256": "b67e649b776b05716d18eaa40958e3742ab883caae2c526eb417fa8245da164e"
+    },
+    "windows-setup": {
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.5-Windows-Setup.exe",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/Minecraft-Server-Launcher-Pro-Max-1.6.5-Windows-Setup.exe",
+      "size": 18871266,
+      "sha256": "c070eedfb9253bf684a69590656acf4f7ac293fb11aec59cc3f5bc50030ad93a"
     },
     "linux-x64": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.4-Linux-x86_64",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.4/Minecraft-Server-Launcher-Pro-Max-1.6.4-Linux-x86_64",
-      "size": 25615312,
-      "sha256": "4659ccb665ea242dd85fd3a2930fa0894206c5ffd9706d58cab2cc1fda4154a7"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.5-Linux-x86_64",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/Minecraft-Server-Launcher-Pro-Max-1.6.5-Linux-x86_64",
+      "size": 25632624,
+      "sha256": "fb1f35d69d218971bc5c8c6fc5ebe54cd8686f710b8ea49f21e2d23407b02167"
+    },
+    "linux-deb": {
+      "name": "minecraft-server-launcher-pro-max_1.6.5_amd64.deb",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/minecraft-server-launcher-pro-max_1.6.5_amd64.deb",
+      "size": 25275514,
+      "sha256": "f0eb6ca9494865b20dcc95488c960f2b7b0f89691c6f60eb3927191162ad24ee"
+    },
+    "linux-tar": {
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.5-Linux-x86_64.tar.gz",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/Minecraft-Server-Launcher-Pro-Max-1.6.5-Linux-x86_64.tar.gz",
+      "size": 25408485,
+      "sha256": "275f18a0fbedd117a5a9c5529c653da34b50f334ae561baebb77a34e62c76b5b"
     },
     "macos-universal": {
-      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.4-macOS-Universal-app.zip",
-      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.4/Minecraft-Server-Launcher-Pro-Max-1.6.4-macOS-Universal-app.zip",
-      "size": 60247222,
-      "sha256": "742f822841c94f67ab9af42fc84a0c41f6b7d20410aab6e43a211c97c5cf4cfa"
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.5-macOS-Universal-app.zip",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/Minecraft-Server-Launcher-Pro-Max-1.6.5-macOS-Universal-app.zip",
+      "size": 60259373,
+      "sha256": "c2bf0793db3a4cc2ff280d97063dde658ac9ca5e943ea12b82266cf74963d8ce"
+    },
+    "macos-dmg": {
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.5-macOS-Universal.dmg",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/Minecraft-Server-Launcher-Pro-Max-1.6.5-macOS-Universal.dmg",
+      "size": 95308594,
+      "sha256": "ea9a41bf2db739755ede7c119455253724162c5d791c2c41b84cbaa5a91ddbe9"
+    },
+    "source": {
+      "name": "Minecraft-Server-Launcher-Pro-Max-1.6.5-src.zip",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/Minecraft-Server-Launcher-Pro-Max-1.6.5-src.zip",
+      "size": 835145,
+      "sha256": "d5cfdefc7aab866436d8cb4eaade48b695a0d7892ffbd5cb66ee4e858833a50f"
+    },
+    "checksums": {
+      "name": "SHA256SUMS.txt",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/SHA256SUMS.txt",
+      "size": 2208,
+      "sha256": "364a0b31be6efe6e139374272bfa1c34a12eeea77eefcf9078fc3bd74cf9927b"
+    },
+    "manual": {
+      "name": "使用说明.md",
+      "url": "https://github.com/ETQWFD/minecraft-MSL-server/releases/download/v1.6.5/使用说明.md",
+      "size": 37735,
+      "sha256": "441b9702a46d844a9b82aa3256ebd5a375d6fb8a45955ff12f1eba048e9929ba"
     }
   }
 }
